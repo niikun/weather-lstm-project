@@ -64,3 +64,7 @@ print(torch.cuda.is_available())       # True なら GPU 使用可
 print(torch.cuda.get_device_name(0))   # 例: Tesla T4
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 ```
+
+## 作者
+
+niikun — 他のプロジェクトは [niikun.net](https://niikun.net) にまとめています。
